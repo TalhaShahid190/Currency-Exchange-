@@ -27,7 +27,7 @@ let dropdawn = async () => {
         dropfrom.appendChild(option2);
         let option1 = document.createElement("option");
         option1.value = key;
-        option1.text = `${name}`;
+        option1.text = `${key}`;
         dropto.appendChild(option1);
         
     }
@@ -35,6 +35,7 @@ let dropdawn = async () => {
     dropfrom.value = "pkr";
 }
 dropdawn();
+
 
 
 
