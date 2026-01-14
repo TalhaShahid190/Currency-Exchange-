@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="converter">
+    <h2>Currency Converter</h2>
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <div class="row">
+      <select id="from">
+        <option>USD</option>
+        <option>PKR</option>
+        <option>EUR</option>
+        <option>INR</option>
+      </select>
+
+      <span>→</span>
+
+      <select id="to">
+        <option>PKR</option>
+        <option>USD</option>
+        <option>EUR</option>
+        <option>INR</option>
+      </select>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+
+    <p id="result">Result will appear here</p>
+  </div>
+
+</body>
+<script src="javascript.js"></script>
+</html>
