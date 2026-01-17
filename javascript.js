@@ -23,11 +23,11 @@ let dropdawn = async () => {
 
         let option2 = document.createElement("option");
         option2.value = key;
-        option2.text = `${key}`;
+        option2.text = `${name}`;
         dropfrom.appendChild(option2);
         let option1 = document.createElement("option");
         option1.value = key;
-        option1.text = `${key}`;
+        option1.text = `${name}`;
         dropto.appendChild(option1);
         
     }
@@ -40,3 +40,4 @@ dropdawn();
 
 
 convertBtn.addEventListener("click", getdata);
+
